@@ -16,6 +16,7 @@ Put changes that are not released under `## Unreleased`. Rename that heading to 
 
 ## Unreleased
 
+- Plume now shows the full Turkish translation.
 - A small VPN icon shows beside the network icon while a VPN is active.
 - **All apps** lists apps in alphabetical order.
 - **Theme packs.** Give your home screen a new layout. Select **Style → Theme pack**, then select **Rail** or **Wall**.
